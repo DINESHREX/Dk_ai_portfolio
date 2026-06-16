@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0b0b0b;
+  --color-foreground: #ededed;
+  --color-accent: #ffb400;
+  
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #0b0b0b;
+  --foreground: #ededed;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb400;
+}
+
+/* Utility for large faded background text */
+.text-faded-bg {
+  color: rgba(255, 255, 255, 0.03);
+  font-weight: 900;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+/* Hide Next.js Dev Error Overlay */
+nextjs-portal {
+  display: none !important;
+}
